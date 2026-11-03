@@ -7,9 +7,9 @@
 ## What we sell
 
 <!-- GENERATED-WHAT-WE-SELL -->
-52 SKUs across 16 brand lines, all imported from Thailand:
+57 SKUs across 17 brand lines, all imported from Thailand:
 
-- **Hong Thai Compound Herb Inhaler**, 3 SKUs. Minimum 600 pcs. Hong Thai Green Formula 1, 25 g (TH-HT-G-25); Hong Thai White, 25 g (TH-HT-W-25); Hong Thai Yellow, 25 g (TH-HT-Y-25).
+- **Hong Thai Compound Herb Inhaler**, 7 SKUs. Minimum 144 pcs or 600 pcs. Hong Thai Green Formula 1, 25 g (TH-HT-G-25); Hong Thai White, 25 g (TH-HT-W-25); Hong Thai Yellow, 25 g (TH-HT-Y-25); Hong Thai roll-on, 3 cc (TH-HT-ROLL-3); Hong Thai tube inhaler, blue (TH-HT-TUBE-B); Hong Thai tube inhaler, green (TH-HT-TUBE-G); Hong Thai roll-on, 8 cc (TH-HT-ROLL-8).
 - **Poy-Sian Mark II Inhaler**, 1 SKU. Minimum 120 pcs. Poy-Sian Mark II 2-in-1 inhaler (TH-PS).
 - **Pim Saen Balm**, 3 SKUs. Minimum 144 pcs. Pim Saen Balm Roller (TH-Pim-Roller); Pim Saen balm oil, liquid (TH-Pim-Oil); Pim Saen cotton-wick inhaler (TH-Pim-Cotton).
 - **Peppermint Field 2-in-1 Inhaler**, 3 SKUs. Minimum 120 pcs or 144 pcs. Peppermint Field 2-in-1 inhaler, white original, 2 ml (TH-PMF-W); Peppermint Field Black Series inhaler, 2 ml (TH-PMF-BK); Peppermint Field Black Series roll-on, 3 cc (TH-PMF-B-Roller).
@@ -20,6 +20,7 @@
 - **Pastel Jelly Balm**, 1 SKU. Minimum 144 pcs. Pastel Jelly Balm, assorted colours, 15 g (TH-PAST-JELLY).
 - **Namman Muay Boxing Liniment**, 1 SKU. Minimum 144 pcs. Namman Muay Thai boxing liniment, 15 cc (TH-MUAYOIL).
 - **Cheng Cheng Herbal Oil**, 3 SKUs. Minimum 72 pcs. Cheng Cheng Oil, blue, eucalyptus, 5 cc (TH-CHENGCHENG-BLUE); Cheng Cheng Oil, red, menthol-peppermint, 5 cc (TH-CHENGCHENG-RED); Cheng Cheng Oil, white, yellow herbal, 5 cc (TH-CHENGCHENG-WHITE).
+- **Green Herb Oil**, 1 SKU. Minimum 144 pcs. Green Herb Oil (TH-GH-OIL).
 - **Tiger Balm Ointments, Rubs & Inhaler**, 10 SKUs. Minimum 120 pcs or 144 pcs. Tiger Balm Inhaler, 2 ml (TH-TIGER-INHALER); Tiger Balm Muscle Rub, 30 g (TH-TIGER-MUSCLE-30); Tiger Balm Neck & Shoulder Rub Boost, 50 g (TH-TIGER-NSBOOST-50); Tiger Balm Red Ointment, 10 g (TH-TIGER-RED-10); Tiger Balm Red Ointment, 19.4 g (TH-TIGER-RED-19); Tiger Balm Red Ointment, 30 g (TH-TIGER-RED-30); Tiger Balm Soft, 25 g (TH-TIGER-SOFT-25); Tiger Balm White Ointment, 10 g (TH-TIGER-WHITE-10); Tiger Balm White Ointment, 19.4 g (TH-TIGER-WHITE-19); Tiger Balm White Ointment, 30 g (TH-TIGER-WHITE-30).
 - **SOFFELL Mosquito Repellent**, 1 SKU. Minimum 144 pcs. SOFFELL mosquito repellent spray, floral, 30 ml (TH-SOFFELL).
 - **Thai Herbal Soap 160 g**, 4 SKUs. Minimum 72 pcs. Thai herbal soap, anti-bacterial ginger, 160 g (TH-SOAP-GINGER); Thai herbal soap, orange papaya, 160 g (TH-SOAP-PAPAYA); Thai herbal soap, rice milk, 160 g (TH-SOAP-RICE); Thai herbal soap, tamarind, 160 g (TH-SOAP-TAMR).
@@ -56,6 +57,7 @@
 - [Thai Wholesale Singapore](https://siamsupply.sg/)
 - [About Siam Supply Co.](https://siamsupply.sg/about/)
 - [Cheng Cheng Oil Singapore](https://siamsupply.sg/cheng-cheng-oil-wholesale-singapore/)
+- [Green Herb Oil Singapore](https://siamsupply.sg/green-herb-oil-wholesale-singapore/)
 - [Gumgig Pean Throat Lozenge Singapore](https://siamsupply.sg/gumgig-pean-wholesale-singapore/)
 - [Happy Noz Nasal Patch Singapore](https://siamsupply.sg/happy-noz-wholesale-singapore/)
 - [Hong Thai Inhaler Recall: Lot 000332 Explained for Retailers](https://siamsupply.sg/hong-thai-inhaler-recall/)
