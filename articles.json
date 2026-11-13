@@ -4,10 +4,11 @@
     {
       "slug": "what-is-yadom-thai-herbal-inhaler",
       "title": "What is yadom? The Thai herbal inhaler, explained",
-      "seo_title": "What Is Yadom? The Thai Herbal Inhaler Explained",
-      "desc": "What a Thai inhaler is, what is inside one, the four formats you will see on the shelf, how to use one properly, and who should not.",
+      "seo_title": "Yadom (Ya Dom) Thai Inhaler: What Is Inside and How to Use It",
+      "desc": "Yadom is the Thai herbal inhaler: menthol, camphor and borneol in a stick or jar. What is inside, the four formats, how to use one and who should not.",
       "category": "Thai inhalers",
       "date": "2026-09-29",
+      "modified": "2026-11-14",
       "hero": "hero.jpg",
       "hero_alt": "Six Thai herbal inhalers: Hong Thai jar, Poy-Sian, Pastel X8, Peppermint Field, Pim Saen cotton-wick jar and Siang Pure inhaler",
       "keywords": [
@@ -74,10 +75,11 @@
     {
       "slug": "red-vs-white-balm-difference",
       "title": "Tiger Balm red vs white, and Thai balms: what the colour tells you",
-      "seo_title": "Red vs White Balm: Tiger Balm and Siang Pure Compared",
-      "desc": "Red balms warm and white balms cool, and the reason is on the label. Tiger Balm and Siang Pure compared, plus which to use when.",
+      "seo_title": "Tiger Balm Red vs White: Which Is Stronger and When to Use It",
+      "desc": "Red Tiger Balm warms and white cools, so neither is simply stronger. What is in each, which to use for aches or a headache, and how Siang Pure compares.",
       "category": "Balms",
       "date": "2026-10-06",
+      "modified": "2026-11-14",
       "hero": "hero.jpg",
       "hero_alt": "Siang Pure red balm and white balm side by side",
       "keywords": [
@@ -87,6 +89,10 @@
         "siang pure balm"
       ],
       "trade_links": [
+        [
+          "tiger-balm-wholesale-singapore",
+          "Tiger Balm"
+        ],
         [
           "thai-medicated-oil-wholesale-singapore",
           "Thai oils and balms"
@@ -110,6 +116,7 @@
       "desc": "Six Thai inhaler brands side by side: format, strength, what is inside, and who each one suits. From an importer that stocks all six.",
       "category": "Thai inhalers",
       "date": "2026-10-09",
+      "modified": "2026-11-14",
       "hero": "hero.jpg",
       "hero_alt": "Hong Thai jar, Poy-Sian Mark II, Pastel X8, Peppermint Field white and Black Series, Pim Saen and Siang Pure inhalers lined up",
       "keywords": [
@@ -159,6 +166,7 @@
       "desc": "Purple, blue, green, yellow, orange and Bug Guard: what each Happy Noz sticker adds, where the patch goes, and how it differs from an inhaler.",
       "category": "Children",
       "date": "2026-10-13",
+      "modified": "2026-11-14",
       "hero": "hero.jpg",
       "hero_alt": "Six Happy Noz onion sticker boxes: purple original, blue, green, yellow, orange and Bug Guard",
       "keywords": [
@@ -187,6 +195,7 @@
       "desc": "Why Thai oils smell of clove and Chinese oils of wintergreen. Siang Pure, Eagle Brand and Kwan Loong labels compared, and which suits which job.",
       "category": "Medicated oils",
       "date": "2026-10-16",
+      "modified": "2026-11-14",
       "hero": "hero.jpg",
       "hero_alt": "Thai medicated oils: Siang Pure ball tips and oils, Cheng Cheng roll-ons, Pim Saen and Namman Muay",
       "keywords": [
@@ -398,6 +407,35 @@
         [
           "23663918542",
           "Pim Saen"
+        ]
+      ]
+    },
+    {
+      "slug": "siang-pure-colours-explained",
+      "title": "Siang Pure colours explained: red vs white oil, white vs yellow balm",
+      "seo_title": "Siang Pure Colours: Red vs White Oil, White vs Yellow Balm",
+      "desc": "Red means hot and white means cool on every Siang Pure. Which box, cap and balm pack is Formula 1, Formula 2, the Yellow Balm and the White Balm.",
+      "category": "Medicated oils",
+      "date": "2026-11-17",
+      "hero": "hero.jpg",
+      "hero_alt": "Siang Pure Formula 1 and Formula 2 oils, a gold ball tip and the White Balm",
+      "keywords": [
+        "siang pure oil white vs red",
+        "siang pure balm white vs yellow",
+        "siang pure yellow balm",
+        "siang pure gold vs silver",
+        "siang pure colours"
+      ],
+      "trade_links": [
+        [
+          "siang-pure-wholesale-singapore",
+          "Siang Pure range"
+        ]
+      ],
+      "shopee": [
+        [
+          "27824149199",
+          "Siang Pure oils and balms"
         ]
       ]
     }
