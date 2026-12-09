@@ -110,6 +110,8 @@ document.addEventListener("click", e => {
       skus: [...order.keys()].join("|").slice(0, 100),
     });
   }
+  if (send && order.size) showSent();
+
   const wa = e.target.closest('a[href*="wa.me"]');
   if (wa && !send && window.gtag) gtag("event", "whatsapp_click");
 
@@ -154,3 +156,74 @@ updateTray();
 const waPlain = $("#waPlain"), waTel = $("#waTel");
 if (waPlain) waPlain.href = `https://wa.me/${WA}?text=${encodeURIComponent("Hi, I'd like a trade quotation from Siam Supply Co.")}`;
 if (waTel) waTel.href = `https://wa.me/${WA}`;
+
+/* After "Send order": WhatsApp opens in a new tab with the list typed in, but
+   the buyer still has to press send there, and on a computer without WhatsApp
+   it stalls on WhatsApp's install page. This panel stays on our page so the
+   list is never lost: copy it, or message the number from a phone. */
+const WA_SHOW = "+" + WA.replace(/^(\d{2})(\d{4})(\d{4})$/, "$1 $2 $3");
+let sentPanel = null;
+
+function showSent() {
+  if (!sentPanel) {
+    sentPanel = document.createElement("div");
+    sentPanel.className = "sent";
+    sentPanel.id = "sentPanel";
+    sentPanel.setAttribute("role", "dialog");
+    sentPanel.setAttribute("aria-labelledby", "sentTitle");
+    sentPanel.innerHTML = `
+      <div class="sent-card">
+        <button class="sent-x" type="button" aria-label="Close">&times;</button>
+        <p class="sent-kicker">One more step</p>
+        <h2 id="sentTitle">Press send in WhatsApp</h2>
+        <p class="sent-lead">Your list is typed into WhatsApp. It only reaches us once you press send there.</p>
+        <div class="sent-alt">
+          <p class="sent-q">WhatsApp did not open?</p>
+          <p>Copy the list and WhatsApp it to <a class="sent-num" href="tel:+${WA}">${WA_SHOW}</a> from your phone.</p>
+          <pre class="sent-text" tabindex="0"></pre>
+          <div class="sent-act">
+            <button class="btn btn-solid sent-copy" type="button">Copy order</button>
+            <a class="btn btn-line sent-retry" target="_blank" rel="noopener">Open WhatsApp again</a>
+          </div>
+          <p class="sent-done" aria-live="polite"></p>
+        </div>
+      </div>`;
+    document.body.appendChild(sentPanel);
+    sentPanel.addEventListener("click", e => {
+      if (e.target === sentPanel || e.target.closest(".sent-x")) hideSent();
+      if (e.target.closest(".sent-copy")) copyOrder();
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") hideSent(); });
+  }
+  sentPanel.querySelector(".sent-text").textContent = orderText();
+  sentPanel.querySelector(".sent-retry").href = $("#traySend").href;
+  sentPanel.querySelector(".sent-done").textContent = "";
+  sentPanel.classList.add("open");
+  sentPanel.querySelector(".sent-x").focus({ preventScroll: true });
+}
+
+function hideSent() {
+  if (sentPanel) sentPanel.classList.remove("open");
+}
+
+function copyOrder() {
+  const text = orderText();
+  const done = msg => { sentPanel.querySelector(".sent-done").textContent = msg; };
+  const ok = () => {
+    done(`Copied. Paste it into a WhatsApp to ${WA_SHOW}.`);
+    if (window.gtag) gtag("event", "order_copied", { lines: order.size });
+  };
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(ok, () => selectText());
+  } else {
+    selectText();
+  }
+  function selectText() {
+    const r = document.createRange();
+    r.selectNodeContents(sentPanel.querySelector(".sent-text"));
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch (_) {}
+    if (copied) ok(); else done("Text selected. Press Ctrl+C or Cmd+C to copy it.");
+  }
+}
