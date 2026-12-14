@@ -4,11 +4,11 @@
     {
       "slug": "what-is-yadom-thai-herbal-inhaler",
       "title": "What is yadom? The Thai herbal inhaler, explained",
-      "seo_title": "Yadom (Ya Dom): The Thai Herbal Inhaler, Meaning and How to Use",
-      "desc": "Yadom is the Thai herbal inhaler: menthol, camphor and borneol in a stick or jar. What is inside, the four formats, how to use one and who should not.",
+      "seo_title": "Yadom: What the Thai Herbal Inhaler Is and How to Use It",
+      "desc": "Yadom (ยาดม) is Thailand's herbal nasal inhaler: menthol, camphor and borneol for a blocked nose or dizziness. How to use one, the formats and cautions.",
       "category": "Thai inhalers",
       "date": "2026-09-29",
-      "modified": "2026-12-09",
+      "modified": "2026-12-15",
       "hero": "hero.jpg",
       "hero_alt": "Six Thai herbal inhalers: Hong Thai jar, Poy-Sian, Pastel X8, Peppermint Field, Pim Saen cotton-wick jar and Siang Pure inhaler",
       "keywords": [
@@ -75,11 +75,11 @@
     {
       "slug": "red-vs-white-balm-difference",
       "title": "Tiger Balm red vs white, and Thai balms: what the colour tells you",
-      "seo_title": "Tiger Balm Red vs White: Difference, Which Is Stronger, When to Use",
-      "desc": "Red Tiger Balm warms and white cools, so neither is simply stronger. What is in each, which to use for aches or a headache, and how Siang Pure compares.",
+      "seo_title": "Tiger Balm Red vs White: Which Is Stronger, Which to Use",
+      "desc": "Red Tiger Balm warms for muscle aches; white cools for headaches and a blocked nose. Neither is simply stronger. What differs and when to use each.",
       "category": "Balms",
       "date": "2026-10-06",
-      "modified": "2026-12-09",
+      "modified": "2026-12-15",
       "hero": "hero.jpg",
       "hero_alt": "Siang Pure red balm and white balm side by side",
       "keywords": [
@@ -365,8 +365,8 @@
     {
       "slug": "how-long-does-a-thai-inhaler-last",
       "title": "How long does a Thai inhaler last, and how to make it last longer",
-      "seo_title": "How Long Does a Thai Inhaler (Yadom) Last?",
-      "desc": "Why yadom fades, which formats keep their scent longest, how to tell when one is finished, and four habits that make it last.",
+      "seo_title": "How Long Does a Thai Inhaler Last? Hong Thai, Poy-Sian, Pastel",
+      "desc": "A herb jar like Hong Thai outlasts a Poy-Sian or Pastel stick by far. Why yadom fades, how to tell when one is done, and four habits that make it last.",
       "category": "Thai inhalers",
       "date": "2026-11-10",
       "hero": "hero.jpg",
@@ -408,7 +408,8 @@
           "23663918542",
           "Pim Saen"
         ]
-      ]
+      ],
+      "modified": "2026-12-15"
     },
     {
       "slug": "siang-pure-colours-explained",
